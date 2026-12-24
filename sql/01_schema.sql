@@ -132,7 +132,7 @@ CREATE TABLE IF NOT EXISTS analytics.fact_phonepe_district_tx_qtr (
     district_name      VARCHAR(120) NOT NULL,
     quarter_key        INTEGER NOT NULL REFERENCES analytics.dim_quarter(quarter_key),
     tx_count           BIGINT NOT NULL CHECK (tx_count >= 0),
-    tx_amount_inr      NUMERIC(20, 2) NOT NULL CHECK (tx_amount_inr >= 0),
+    tx_amount_inr      NUMERIC(20, 2) CHECK (tx_amount_inr >= 0),
     release_tag        VARCHAR(40) NOT NULL,
     loaded_at          TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     UNIQUE (state_id, district_name, quarter_key, release_tag)
