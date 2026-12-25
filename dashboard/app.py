@@ -954,13 +954,13 @@ with tab_lineage:
 
     k1, k2, k3, k4 = st.columns(4)
     with k1:
-        kpi_card("Warehouse Objects", f"{n_tables} tables / {n_views} views", "Live PostgreSQL `analytics` schema")
+        kpi_card("Warehouse Objects", f"{n_tables} tables / {n_views} views", "Live PostgreSQL analytics schema")
     with k2:
         kpi_card("Total Fact Rows", f"{fact_rows_total:,}", "6 populated fact tables + 1 stub", accent="navy")
     with k3:
         kpi_card("ETL Audit Runs", f"{len(audit_df)}", f"{n_pass} PASS entries logged", accent="amber")
     with k4:
-        kpi_card("Connection Mode", "Read-Only", "Session-locked via `db_utils.py`", accent="navy")
+        kpi_card("Connection Mode", "Read-Only", "Session-locked via db_utils.py", accent="navy")
 
     st.markdown("")
     cl, cr = st.columns([1, 1.45])
