@@ -7,3 +7,6 @@ data/raw/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Generated BI/CSV exports (reproducible via src/07_export_and_charts.py)
+exports/
